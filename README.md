@@ -4,8 +4,7 @@ Assignment and Lab Tracker
 
 ## Description
 
-A web application that helps university students
-manage assignments, programming labs, and deadlines.
+A web application that helps university assignments...
 
 ## Planned Features
 
